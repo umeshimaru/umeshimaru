@@ -59,3 +59,14 @@
   <h2>📚 学習ログ</h2>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umeshimaru&theme=2077" />
 </div>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./assets/profile-cards/contributions.dark.svg"
+  />
+  <img
+    alt="GitHub Contributions"
+    src="./assets/profile-cards/contributions.light.svg"
+    width="100%"
+  />
+</picture>
