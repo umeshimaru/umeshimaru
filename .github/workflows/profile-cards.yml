@@ -1,0 +1,30 @@
+name: Profile Cards
+
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Render profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: umeshimaru
+          cards: contributions
+          output-dir: assets/profile-cards
+          themes: light,dark
+          palette: green
+          commit: true
+          
